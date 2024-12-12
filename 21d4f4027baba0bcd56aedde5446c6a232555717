@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "85285db3_9228ed7f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-12-12T17:58:59Z",
+      "side": 1,
+      "message": "This is mini_chromium. You don’t need to name the repository in the commit message.",
+      "revId": "21d4f4027baba0bcd56aedde5446c6a232555717",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "d49460e9_c58be539",
@@ -14,6 +31,23 @@
       "writtenOn": "2024-12-12T17:09:48Z",
       "side": 1,
       "message": "This is a much more minimal change that gives me what I need.",
+      "revId": "21d4f4027baba0bcd56aedde5446c6a232555717",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8fecffd7_93179bba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-12-12T17:58:59Z",
+      "side": 1,
+      "message": "Minimal change LGTM.",
       "revId": "21d4f4027baba0bcd56aedde5446c6a232555717",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
