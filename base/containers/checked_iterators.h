@@ -47,8 +47,12 @@ class CheckedContiguousIterator {
                                                           T* current,
                                                           const T* end)
       : start_(start), current_(current), end_(end) {
-    CHECK_LE(start, current);
-    CHECK_LE(current, end);
+    // Casting to `const void*` ensures `CHECK_EQ()` will not try to print a
+    // C-style string if `T` is a character type.
+    CHECK_LE(static_cast<const void*>(start_),
+             static_cast<const void*>(current_));
+    CHECK_LE(static_cast<const void*>(current_),
+             static_cast<const void*>(end_));
   }
 
   constexpr CheckedContiguousIterator(const CheckedContiguousIterator& other) =
@@ -66,8 +70,10 @@ class CheckedContiguousIterator {
     // We explicitly don't delegate to the 3-argument constructor here. Its
     // CHECKs would be redundant, since we expect |other| to maintain its own
     // invariant. However, DCHECKs never hurt anybody. Presumably.
-    DCHECK_LE(other.start_, other.current_);
-    DCHECK_LE(other.current_, other.end_);
+    DCHECK_LE(static_cast<const void*>(other.start_),
+              static_cast<const void*>(other.current_));
+    DCHECK_LE(static_cast<const void*>(other.current_),
+              static_cast<const void*>(other.end_));
   }
 
   ~CheckedContiguousIterator() = default;
@@ -88,7 +94,8 @@ class CheckedContiguousIterator {
   }
 
   constexpr CheckedContiguousIterator& operator++() {
-    CHECK_NE(current_, end_);
+    CHECK_LT(static_cast<const void*>(current_),
+             static_cast<const void*>(end_));
     ++current_;
     return *this;
   }
@@ -100,7 +107,8 @@ class CheckedContiguousIterator {
   }
 
   constexpr CheckedContiguousIterator& operator--() {
-    CHECK_NE(current_, start_);
+    CHECK_GT(static_cast<const void*>(current_),
+             static_cast<const void*>(start_));
     --current_;
     return *this;
   }
@@ -157,12 +165,14 @@ class CheckedContiguousIterator {
   }
 
   constexpr reference operator*() const {
-    CHECK_NE(current_, end_);
+    CHECK_LT(static_cast<const void*>(current_),
+             static_cast<const void*>(end_));
     return *current_;
   }
 
   constexpr pointer operator->() const {
-    CHECK_NE(current_, end_);
+    CHECK_LT(static_cast<const void*>(current_),
+             static_cast<const void*>(end_));
     return current_;
   }
 
@@ -190,8 +200,10 @@ class CheckedContiguousIterator {
 
  private:
   constexpr void CheckComparable(const CheckedContiguousIterator& other) const {
-    CHECK_EQ(start_, other.start_);
-    CHECK_EQ(end_, other.end_);
+    CHECK_EQ(static_cast<const void*>(start_),
+             static_cast<const void*>(other.start_));
+    CHECK_EQ(static_cast<const void*>(end_),
+             static_cast<const void*>(other.end_));
   }
 
   // RAW_PTR_EXCLUSION: T can be a STACK_ALLOCATED class.

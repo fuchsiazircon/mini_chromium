@@ -56,11 +56,6 @@ namespace base {
 
 [[nodiscard]] std::string StrCat(span<const StringPiece> pieces);
 
-// Initializer list forwards to the array version.
-inline std::string StrCat(std::initializer_list<StringPiece> pieces) {
-  return StrCat(make_span(pieces));
-}
-
 }  // namespace base
 
 #endif  // BASE_STRINGS_STRCAT_H_
