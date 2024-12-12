@@ -196,7 +196,7 @@ class TRIVIAL_ABI GSL_OWNER HeapArray {
   base::span<T> leak() && {
     HeapArray<T> dropped = std::move(*this);
     T* leaked = dropped.data_.release();
-    return make_span(leaked, dropped.size_);
+    return span(leaked, dropped.size_);
   }
 
   // Delete the memory previously obtained from leak(). Argument is a pointer
