@@ -16,6 +16,58 @@
       "message": "Thanks Mark; can you submit for me?",
       "revId": "0993989dd72dd88390ae85f4f660345c266184d7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5ed5de5_8365a0ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-12-12T15:53:55Z",
+      "side": 1,
+      "message": "\u003e Thanks Mark; can you submit for me?\n\nI’ve added you as a Crashpad committer (which I thought I did last time, but I guess not), so once you’re ready, you should be able to submit this yourself.\n\nThere’s no CQ set up in mini_chromium, so use the Submit button in Gerrit.",
+      "parentUuid": "dfac093d_68e016a6",
+      "revId": "0993989dd72dd88390ae85f4f660345c266184d7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "235da267_0f6c1a75",
+        "filename": "base/numerics/safe_math_shared_impl.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-12-12T15:53:55Z",
+      "side": 1,
+      "message": "Actually, for mini_chromium, I would prefer dropping this #if and the related support from build_config.h. mini_chromium doesn’t actually support this platform.",
+      "revId": "0993989dd72dd88390ae85f4f660345c266184d7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c643da81_24b5c056",
+        "filename": "base/numerics/safe_math_shared_impl.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-12-12T15:53:55Z",
+      "side": 1,
+      "message": "or Native Client, so this is irrelevant here too.",
+      "revId": "0993989dd72dd88390ae85f4f660345c266184d7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
