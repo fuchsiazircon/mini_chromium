@@ -148,6 +148,8 @@ class WinTool(object):
   def ExecAsmWrapper(self, arch, *args):
     """Filter logo banner from invocations of asm.exe."""
     env = _GetEnvAsDict(arch)
+    args = list(args)  # *args is a tuple by default, which is read-only.
+    args[0] = args[0].replace('/', '\\')
     popen = subprocess.Popen(args, env=env, shell=True,
                              stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     out, _ = popen.communicate()
