@@ -16,6 +16,46 @@
       "message": "...now it\u0027s done!",
       "revId": "f9062eceeb9fde91a84ffadda8564163506a5e22",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "098a1563_1aca38f0",
+        "filename": "build/win_helper.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T20:25:13Z",
+      "side": 1,
+      "message": "haaaa!\n\nhttps://i.giphy.com/ckohjRxrP1ey4.webp",
+      "revId": "f9062eceeb9fde91a84ffadda8564163506a5e22",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cd65296_9e0a804b",
+        "filename": "build/win_helper.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T20:25:13Z",
+      "side": 1,
+      "message": "slash this `a` too.",
+      "range": {
+        "startLine": 118,
+        "startChar": 12,
+        "endLine": 118,
+        "endChar": 14
+      },
+      "revId": "f9062eceeb9fde91a84ffadda8564163506a5e22",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -394,6 +394,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6de45165_26088def",
+        "filename": "build/config/BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 778,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T20:25:13Z",
+      "side": 1,
+      "message": "\u003e It\u0027s needed as in without it, ninja won\u0027t be able to know that it needs to rebuild if a file #included in a .S file is touched. Other than that, things work fine without it.\n\nOK, the “show” was confusing me, but it’s not really for “show”, it’s to get it to dump its dependency map.",
+      "parentUuid": "9b9feb8d_376f1566",
+      "range": {
+        "startLine": 778,
+        "startChar": 36,
+        "endLine": 778,
+        "endChar": 49
+      },
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2cdc3fe0_c69ccae8",
