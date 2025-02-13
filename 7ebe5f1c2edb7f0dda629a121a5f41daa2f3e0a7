@@ -16,6 +16,202 @@
       "message": "If you want someone to do the follow-up work, it\u0027s probably a good idea to let them review this.\n\nIt\u0027s pretty similar to the setup in Chromium, but a bit less complicated (and less flexible).",
       "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0062c887_7c6c0134",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T16:46:52Z",
+      "side": 1,
+      "message": "\u003e If you want someone to do the follow-up work, it\u0027s probably a good idea to let them review this.\n\nLet’s have Devon also do a review. Devon, I’m bringing you in since this is toolchain-heavy, and the MSVC++-clang distinction would be a good area for you to explore. MSVC++ is largely irrelevant to Chrome in a lot of ways now (and increasingly so once this work Nico is doing lands), but we still do our Windows builds via the clang-cl MSVC++ compatibility driver, so it’s still valuable to know this stuff.\n\n\u003e It\u0027s pretty similar to the setup in Chromium, but a bit less complicated (and less flexible).\n\nLooks like it’s exactly what we need for now, though.",
+      "parentUuid": "d73e542f_58a606b2",
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "39c4698e_a0f4e46b",
+        "filename": "build/compiler.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T16:46:52Z",
+      "side": 1,
+      "message": "Clever.\n\nWe might consider this temporary and move toward clang by default on Windows. If our bots are only watching the clang build, we’re going to break the MSVC++ build without knowing it.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 0
+      },
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8590b559_03b36834",
+        "filename": "build/config/BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T16:46:52Z",
+      "side": 1,
+      "message": "Can we change Crashpad’s DEPS file to check this out into `win-amd64` instead of `windows-amd64` and get rid of this special case?",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 50,
+        "endChar": 62
+      },
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "456d78a3_9ef4cd53",
+        "filename": "build/config/BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T16:46:52Z",
+      "side": 1,
+      "message": "No `-Wall` or `-Werror` for clang on Windows. Does clang-cl interpret `/W4 /WX` as an exact equivalent?\n\nHow about `-Wendif-labels` and `-Wextra` that also appear here?",
+      "range": {
+        "startLine": 146,
+        "startChar": 0,
+        "endLine": 149,
+        "endChar": 16
+      },
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40f8137a_47375066",
+        "filename": "build/config/BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T16:46:52Z",
+      "side": 1,
+      "message": "Is it possible to specify these two as `--target` now, to help along a arm64→x86[_64] cross builds?\n\n(Asking because I would be in that target audience: most of my Windows running is win-arm64 now.)",
+      "range": {
+        "startLine": 260,
+        "startChar": 0,
+        "endLine": 263,
+        "endChar": 28
+      },
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d16828b3_dfba4537",
+        "filename": "build/config/BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 778,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T16:46:52Z",
+      "side": 1,
+      "message": "Needed?",
+      "range": {
+        "startLine": 778,
+        "startChar": 36,
+        "endLine": 778,
+        "endChar": 49
+      },
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85f17609_c26571a2",
+        "filename": "build/config/BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 778,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T16:46:52Z",
+      "side": 1,
+      "message": "You can write this all on one line.",
+      "range": {
+        "startLine": 777,
+        "startChar": 0,
+        "endLine": 778,
+        "endChar": 50
+      },
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2cdc3fe0_c69ccae8",
+        "filename": "build/config/BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 784,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T16:46:52Z",
+      "side": 1,
+      "message": "The logic here is a little hard to follow because the outermost test is “arm64?”, and then inside that, it’s “clang?”, but in the `else` branch, you’ve got an “x86_64?” question further inside both the “clang?” and “not clang?” arms.\n\nEven reading back my summary, I’m finding it hard to parse. And maybe that’s because I’ve intentionally referred to the two x86 branches as arms. See what I did there?\n\nMaybe a better way to structure this would be\n\n```\n   is_msvc_assembler \u003d true\n   if (mini_chromium_is_clang) {\n     if (invoker.current_cpu \u003d\u003d \"arm64\") {\n       ml \u003d \"$cc …\"\n       is_msvc_assembler \u003d false\n       depsformat \u003d \"msvc\"\n     } else {\n       ml \u003d … + \"/bin/llvm-ml.exe\"  # because you want to share the rebase_path\n       if (invoker.current_cpu \u003d\u003d \"x64\") {\n         ml +\u003d \" -m64\"\n       } else {\n         ml +\u003d \" -m32\"\n       }\n     }\n   } else {\n     if (invoker.current_cpu \u003d\u003d \"arm64\") {\n       ml \u003d \"armasm64.exe\"\n     } else if (invoker.current_cpu \u003d\u003d \"x64\") {\n       ml \u003d \"ml64.exe\"\n     } else {\n       ml \u003d \"ml.exe\"\n     }\n   }\n```\n\nI think that with that structure, both arms (heh) operate in parallel, which is much easier for understanding and checking.",
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce864f3c_dda0ff9b",
+        "filename": "build/win_helper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-13T16:46:52Z",
+      "side": 1,
+      "message": "This is the same as lines 136-137. Let’s refactor it into a common helper function that both can share.",
+      "range": {
+        "startLine": 151,
+        "startChar": 0,
+        "endLine": 152,
+        "endChar": 40
+      },
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
