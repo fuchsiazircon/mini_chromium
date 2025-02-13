@@ -38,6 +38,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "bb60e6cd_64fc4b4a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3481761
+      },
+      "writtenOn": "2025-02-13T17:19:38Z",
+      "side": 1,
+      "message": "Taken a look. I think I mostly understand what\u0027s going on. I can definitely follow up on enabling the warnings, and I\u0027m sure I can figure out the other cleanups as well when we get to them.",
+      "parentUuid": "0062c887_7c6c0134",
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "39c4698e_a0f4e46b",
         "filename": "build/compiler.gni",
         "patchSetId": 1
