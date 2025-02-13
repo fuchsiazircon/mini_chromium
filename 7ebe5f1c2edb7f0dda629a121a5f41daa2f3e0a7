@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d73e542f_58a606b2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2025-02-13T01:39:35Z",
+      "side": 1,
+      "message": "If you want someone to do the follow-up work, it\u0027s probably a good idea to let them review this.\n\nIt\u0027s pretty similar to the setup in Chromium, but a bit less complicated (and less flexible).",
+      "revId": "7ebe5f1c2edb7f0dda629a121a5f41daa2f3e0a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
