@@ -251,27 +251,14 @@ config("default") {
 
     cflags_cc = [ "/std:c++20" ]
 
-    if (mini_chromium_is_clang) {
-      if (current_cpu == "x86") {
-        cflags += [ "--target=i386-pc-windows" ]
-      } else if (current_cpu == "x64") {
-        cflags += [ "--target=x86_64-pc-windows" ]
-      } else if (current_cpu == "arm64") {
-        cflags += [ "--target=aarch64-pc-windows" ]
-      } else {
-        assert(false, "Unsupported architecture")
-      }
+    if (current_cpu == "x86") {
+      cflags += [ "--target=i386-pc-windows" ]
+    } else if (current_cpu == "x64") {
+      cflags += [ "--target=x86_64-pc-windows" ]
+    } else if (current_cpu == "arm64") {
+      cflags += [ "--target=aarch64-pc-windows" ]
     } else {
-      cflags += [
-        "/wd4100",  # Unreferenced formal parameter.
-        "/wd4127",  # Conditional expression is constant.
-        "/wd4324",  # Structure was padded due to alignment specifier.
-        "/wd4351",  # elements of array will be default initialized.
-        "/wd4577",  # 'noexcept' used with no exception handling mode specified.
-      ]
-
-      # This is the default in clang, no need to pass it there.
-      cflags_cc += [ "/Zc:__cplusplus" ]
+      assert(false, "Unsupported architecture")
     }
 
     ldflags += [ "/DEBUG" ]
@@ -676,17 +663,10 @@ if (mini_chromium_is_win) {
     toolchain("msvc_toolchain_$target_name") {
       # @rsp files are not used for simplicity, and because mini_chromium and
       # Crashpad shouldn't require them in any configurations.
-      if (mini_chromium_is_clang) {
-        cc = rebase_path(clang_path, root_build_dir) + "/bin/clang-cl.exe"
-        cxx = rebase_path(clang_path, root_build_dir) + "/bin/clang-cl.exe"
-        ar = rebase_path(clang_path, root_build_dir) + "/bin/lld-link.exe /lib"
-        ld = rebase_path(clang_path, root_build_dir) + "/bin/lld-link.exe"
-      } else {
-        cc = "cl.exe"
-        cxx = "cl.exe"
-        ar = "lib.exe"
-        ld = "link.exe"
-      }
+      cc = rebase_path(clang_path, root_build_dir) + "/bin/clang-cl.exe"
+      cxx = rebase_path(clang_path, root_build_dir) + "/bin/clang-cl.exe"
+      ar = rebase_path(clang_path, root_build_dir) + "/bin/lld-link.exe /lib"
+      ld = rebase_path(clang_path, root_build_dir) + "/bin/lld-link.exe"
       lib_switch = ""
       lib_dir_switch = "/LIBPATH:"
       env = invoker.environment_file
@@ -766,40 +746,16 @@ if (mini_chromium_is_win) {
       }
 
       tool("asm") {
-        is_msvc_assembler = true
-
-        if (mini_chromium_is_clang) {
-          if (invoker.current_cpu == "arm64") {
-              ml = "$cc --target=aarch64-pc-windows -o{{output}} /showIncludes"
-              is_msvc_assembler = false
-              depsformat = "msvc"
-            } else {
-              ml = rebase_path(clang_path, root_build_dir) + "/bin/llvm-ml.exe"
-              if (invoker.current_cpu == "x64") {
-                ml += " -m64"
-              } else {
-                ml += " -m32"
-              }
-            }
+        if (invoker.current_cpu == "arm64") {
+          command = "\"$python_path\" $helper_path asm-wrapper $env $cc --target=aarch64-pc-windows -o{{output}} /showIncludes /Fo{{output}} {{include_dirs}} {{asmflags}} {{source}}"
+          depsformat = "msvc"
         } else {
-          if (invoker.current_cpu == "arm64") {
-              ml = "armasm64.exe"
-            } if (invoker.current_cpu == "x64") {
-              ml = "ml64.exe"
-            } else {
-              ml = "ml.exe"
-            }
-        }
-
-        if (is_msvc_assembler) {
-          ml += " /nologo /Fo{{output}}"
-
-          if (invoker.current_cpu == "arm64") {
-            command = "\"$python_path\" $helper_path asm-wrapper $env $ml {{include_dirs}} {{asmflags}} {{source}}"
+          ml = rebase_path(clang_path, root_build_dir) + "/bin/llvm-ml.exe"
+          if (invoker.current_cpu == "x64") {
+            ml += " -m64"
           } else {
-            command = "\"$python_path\" $helper_path asm-wrapper $env $ml {{defines}} {{include_dirs}} {{asmflags}} /c {{source}}"
+            ml += " -m32"
           }
-        } else {
           command = "$ml {{defines}} {{include_dirs}} {{asmflags}} {{source}}"
         }
 
