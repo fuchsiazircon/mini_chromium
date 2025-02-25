@@ -141,31 +141,15 @@ class WinTool(object):
     """
     env = _GetEnvAsDict(arch)
     args = _SlashSlashes(args)
-    link = subprocess.Popen(args, env=env, shell=True, stdout=subprocess.PIPE)
-    out, _ = link.communicate()
-    for line in out.splitlines():
-      line = line.decode("utf-8")
-      if (not line.startswith('   Creating library ') and
-          not line.startswith('Generating code') and
-          not line.startswith('Finished generating code')):
-        print(line)
+    link = subprocess.run(args, env=env, shell=True)
     return link.returncode
 
   def ExecAsmWrapper(self, arch, *args):
     """Filter logo banner from invocations of asm.exe."""
     env = _GetEnvAsDict(arch)
     args = _SlashSlashes(args)
-    popen = subprocess.Popen(args, env=env, shell=True,
-                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-    out, _ = popen.communicate()
-    for line in out.splitlines():
-      line = line.decode("utf-8")
-      if (not line.startswith('Copyright (C) Microsoft Corporation') and
-          not line.startswith('Microsoft (R) Macro Assembler') and
-          not line.startswith(' Assembling: ') and
-          line):
-        print(line)
-    return popen.returncode
+    asm = subprocess.run(args, env=env, shell=True)
+    return asm.returncode
 
   def ExecGetVisualStudioData(self, outdir, toolchain_path):
     setenv_paths = [
