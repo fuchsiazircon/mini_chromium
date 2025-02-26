@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4400e258_72e8e377",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-26T21:13:37Z",
+      "side": 1,
+      "message": "I wasn’t able to reproduce https://crbug.com/399124607, but I discovered this while trying.",
+      "revId": "3d5d3a8ee77470275442dcb10ac235442ca30e60",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
