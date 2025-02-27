@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "366315dd_e766b08a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2025-02-27T19:01:51Z",
+      "side": 1,
+      "message": "Could\u0027ve saved some work if we had landed the patch to remove the msvc codepaths sooner ;)",
+      "revId": "536ece825884277bb20a13151faad6a1a1a36575",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
