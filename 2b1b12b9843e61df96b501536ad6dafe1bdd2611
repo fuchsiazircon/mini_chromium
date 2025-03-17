@@ -16,6 +16,23 @@
       "message": "I ran into this when building Fuchsia on macOS:\n```\n../../third_party/mini_chromium/src/base/apple/foundation_util.mm:57:1: warning: \u0027SecACLGetTypeID\u0027 is deprecated: first deprecated in macOS 10.10 - SecKeychain is deprecated [-Wdeprecated-declarations]\n   57 | CF_CAST_DEFN(SecACL)\n      | ^\n../../third_party/mini_chromium/src/base/apple/foundation_util.mm:25:32: note: expanded from macro \u0027CF_CAST_DEFN\u0027\n   25 |     if (CFGetTypeID(cf_val) \u003d\u003d TypeCF##GetTypeID()) {              \\\n      |                                ^\n\u003cscratch space\u003e:52:1: note: expanded from here\n   52 | SecACLGetTypeID\n      | ^\n/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Security.framework/Headers/SecACL.h:64:11: note: \u0027SecACLGetTypeID\u0027 has been explicitly marked deprecated here\n   64 |         CFTypeID SecACLGetTypeID(void)\n      |                  ^\n../../third_party/mini_chromium/src/base/apple/foundation_util.mm:58:1: warning: \u0027SecTrustedApplicationGetTypeID\u0027 is deprecated: first deprecated in macOS 10.10 - SecKeychain is deprecated [-Wdeprecated-declarations]\n   58 | CF_CAST_DEFN(SecTrustedApplication)\n      | ^\n../../third_party/mini_chromium/src/base/apple/foundation_util.mm:25:32: note: expanded from macro \u0027CF_CAST_DEFN\u0027\n   25 |     if (CFGetTypeID(cf_val) \u003d\u003d TypeCF##GetTypeID()) {              \\\n      |                                ^\n\u003cscratch space\u003e:65:1: note: expanded from here\n   65 | SecTrustedApplicationGetTypeID\n      | ^\n/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Security.framework/Headers/SecTrustedApplication.h:48:10: note: \u0027SecTrustedApplicationGetTypeID\u0027 has been explicitly marked deprecated here\n   48 | CFTypeID SecTrustedApplicationGetTypeID(void)\n      |          ^\n2 warnings generated.\n```\n\nSince I am no longer a Google employee, this change might require two reviewers to sign off. Thanks!",
       "revId": "2b1b12b9843e61df96b501536ad6dafe1bdd2611",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4ce16a2_63e6e4c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000023
+      },
+      "writtenOn": "2025-03-17T00:53:02Z",
+      "side": 1,
+      "message": "This seems fine to me but I am not an owner in mini_chromium. See https://chromium.googlesource.com/chromium/mini_chromium/+/refs/heads/main/OWNERS. Recusing myself.\n\nProposing Leonard as a replacement, but the \"show owners\" button is a good guide as to who can review.",
+      "revId": "2b1b12b9843e61df96b501536ad6dafe1bdd2611",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
