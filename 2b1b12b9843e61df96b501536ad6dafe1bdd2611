@@ -51,6 +51,23 @@
       "parentUuid": "e4ce16a2_63e6e4c2",
       "revId": "2b1b12b9843e61df96b501536ad6dafe1bdd2611",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df3f2957_e8b1134f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-03-17T15:59:42Z",
+      "side": 1,
+      "message": "These types were never used in mini_chromium or Crashpad, and should never have been in this file.\n\nI can say the same about some other types in this file, as well. They should also be removed.",
+      "revId": "2b1b12b9843e61df96b501536ad6dafe1bdd2611",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
