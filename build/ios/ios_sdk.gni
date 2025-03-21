@@ -3,10 +3,25 @@
 # found in the LICENSE file.
 
 declare_args() {
+  # The iOS-based platform being targeted. Possible values: "iphoneos", "tvos".
+  # The default is "iphoneos".
+  target_platform = "iphoneos"
+}
+
+declare_args() {
   # The minimum runtime iOS version that built products are expected to run
   # on.  If empty, the toolchain will choose its own default, typically the
   # most recent OS version.
-  ios_deployment_target = "14.0"
+  if (target_platform == "iphoneos") {
+    ios_deployment_target = "14.0"
+  } else if (target_platform == "tvos") {
+    # Pick something recent enough so that we avoid build errors like (as of
+    # commit cfe842c0):
+    #
+    # ../../test/ios/host/cptest_application_delegate.mm:143:18: error: 'keyWindow' is only available on tvOS 15.0 or newer [-Werror,-Wunguarded-availability-new]
+    # 143 |     return scene.keyWindow;
+    ios_deployment_target = "15.0"
+  }
 
   # SDK path to use. When empty this will use the default SDK based on the
   # value of use_ios_simulator.
@@ -42,12 +57,22 @@ use_ios_simulator = target_environment == "simulator"
 
 if (ios_sdk_path == "") {
   # Compute default target.
-  if (use_ios_simulator) {
-    ios_sdk_name = "iphonesimulator"
-    ios_sdk_platform = "iPhoneSimulator"
-  } else {
-    ios_sdk_name = "iphoneos"
-    ios_sdk_platform = "iPhoneOS"
+  if (target_platform == "iphoneos") {
+    if (use_ios_simulator) {
+      ios_sdk_name = "iphonesimulator"
+      ios_sdk_platform = "iPhoneSimulator"
+    } else {
+      ios_sdk_name = "iphoneos"
+      ios_sdk_platform = "iPhoneOS"
+    }
+  } else if (target_platform == "tvos") {
+    if (use_ios_simulator) {
+      ios_sdk_name = "appletvsimulator"
+      ios_sdk_platform = "AppleTVSimulator"
+    } else {
+      ios_sdk_name = "appletvos"
+      ios_sdk_platform = "AppleTVOS"
+    }
   }
 
   ios_sdk_info_args = [ "--get_sdk_info" ]
