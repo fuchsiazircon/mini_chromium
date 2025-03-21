@@ -23,7 +23,9 @@
 // in favor of OS_LOG (Unified Logging).
 #include <AvailabilityMacros.h>
 #if BUILDFLAG(IS_IOS)
-#if !defined(__IPHONE_10_0) || __IPHONE_OS_VERSION_MIN_REQUIRED < __IPHONE_10_0
+#if (!defined(__IPHONE_10_0) ||                           \
+     __IPHONE_OS_VERSION_MIN_REQUIRED < __IPHONE_10_0) && \
+    !BUILDFLAG(IS_IOS_TVOS)
 #define USE_ASL
 #endif
 #else  // !BUILDFLAG(IS_IOS)
