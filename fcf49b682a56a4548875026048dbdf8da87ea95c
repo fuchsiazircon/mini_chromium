@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee221158_e741cd99",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1444118
+      },
+      "writtenOn": "2025-03-24T22:02:00Z",
+      "side": 1,
+      "message": "PTAL. This will need to be fixed before Fuchsia can update their toolchain.",
+      "revId": "fcf49b682a56a4548875026048dbdf8da87ea95c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
