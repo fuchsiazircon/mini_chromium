@@ -50,6 +50,24 @@
       "message": "Can you run `git cl format` on this?",
       "revId": "fcf49b682a56a4548875026048dbdf8da87ea95c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c7daa81_31a5367e",
+        "filename": "base/numerics/safe_conversions_impl.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1444118
+      },
+      "writtenOn": "2025-03-25T16:10:16Z",
+      "side": 1,
+      "message": "hmm, I made the CL from Fuchsia\u0027s tree. Seems like the formatter is getting the Fuchsia .clang_format rules instead of the mini_chromium ones. Not totally sure how to address that. Is there a way to do that w/o a full checkout?",
+      "parentUuid": "4c7f04f8_3dfb4780",
+      "revId": "fcf49b682a56a4548875026048dbdf8da87ea95c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
