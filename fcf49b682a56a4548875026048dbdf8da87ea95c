@@ -86,6 +86,24 @@
       "parentUuid": "1c7daa81_31a5367e",
       "revId": "fcf49b682a56a4548875026048dbdf8da87ea95c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "08c8bc27_809e97f4",
+        "filename": "base/numerics/safe_conversions_impl.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-03-25T16:30:49Z",
+      "side": 1,
+      "message": "\u003e ah, `git-clang-format --style google` seems to be the correct incantation.\n\n`--style\u003dchromium`. Sometimes, there’s a difference. There isn’t one here, so LGTM.\n\nTurns out that we’ve been reliant on Crashpad’s `.clang-format` file for mini_chromium, so I just prepared https://chromium-review.googlesource.com/c/6391196.",
+      "parentUuid": "51448b2c_e7d676fa",
+      "revId": "fcf49b682a56a4548875026048dbdf8da87ea95c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
