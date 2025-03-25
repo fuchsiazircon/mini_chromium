@@ -33,6 +33,23 @@
       "message": "still lgtm :)",
       "revId": "7ca3f399f4bfbd9d9ab3f61843dc2234a406c935",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73469d07_e1160109",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1444118
+      },
+      "writtenOn": "2025-03-25T21:02:35Z",
+      "side": 1,
+      "message": "Thanks for the +2\u0027s. 😊 Its been a long time since I landed anything in chromium ... I don\u0027t recall the submit button being greyed out? Does that mean I need a project member to click submit on my behalf?",
+      "revId": "7ca3f399f4bfbd9d9ab3f61843dc2234a406c935",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
