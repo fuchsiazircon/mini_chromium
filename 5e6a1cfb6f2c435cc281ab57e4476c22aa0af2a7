@@ -74,6 +74,30 @@
       ],
       "revId": "5e6a1cfb6f2c435cc281ab57e4476c22aa0af2a7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d856402a_cf85c6fe",
+        "filename": "build/ios/ios_sdk.gni",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 3766762
+      },
+      "writtenOn": "2025-03-25T14:57:51Z",
+      "side": 1,
+      "message": "Makes sense, it turns out that this part of the code even has an `@available()` block already. Done.",
+      "parentUuid": "7418a444_0923309c",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 39
+      },
+      "revId": "5e6a1cfb6f2c435cc281ab57e4476c22aa0af2a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
