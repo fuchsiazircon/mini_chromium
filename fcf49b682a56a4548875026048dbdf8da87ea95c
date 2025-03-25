@@ -33,6 +33,23 @@
       "message": "lgtm",
       "revId": "fcf49b682a56a4548875026048dbdf8da87ea95c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c7f04f8_3dfb4780",
+        "filename": "base/numerics/safe_conversions_impl.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-03-25T02:56:17Z",
+      "side": 1,
+      "message": "Can you run `git cl format` on this?",
+      "revId": "fcf49b682a56a4548875026048dbdf8da87ea95c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
