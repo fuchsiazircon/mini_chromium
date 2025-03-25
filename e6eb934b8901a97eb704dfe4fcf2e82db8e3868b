@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f1be449_832e559e",
+        "filename": "base/logging.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-03-25T13:16:41Z",
+      "side": 1,
+      "message": "We may not care about this ASL code on any Apple platform any longer. os_log should be available on anything that we’re interested in supporting. We could do a more comprehensive ASL purge.",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 15
+      },
+      "revId": "e6eb934b8901a97eb704dfe4fcf2e82db8e3868b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
