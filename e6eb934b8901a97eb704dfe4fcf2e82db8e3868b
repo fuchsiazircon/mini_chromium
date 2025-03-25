@@ -46,6 +46,30 @@
       },
       "revId": "e6eb934b8901a97eb704dfe4fcf2e82db8e3868b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24ad6cdf_a7df8b75",
+        "filename": "base/logging.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-03-25T14:19:06Z",
+      "side": 1,
+      "message": "\u003e I don\u0027t think we reference asl anywhere else in Chromium or Crashpad or Breakpad (except one include in https://chromium.googlesource.com/breakpad/breakpad/+/master/src/client/ios/BreakpadController.mm, but I don\u0027t see `asl_/ASL` used in Breakpad either)\n\u003e \n\u003e Can we remove the ASL blocks here instead?\n\nYes.",
+      "parentUuid": "879646dc_8b23c3b6",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 15
+      },
+      "revId": "e6eb934b8901a97eb704dfe4fcf2e82db8e3868b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
