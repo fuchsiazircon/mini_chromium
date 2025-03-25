@@ -33,6 +33,47 @@
       "message": "tvOS is most like iOS, so Justin should do the first-pass review, and I’ll take a look also.",
       "revId": "5e6a1cfb6f2c435cc281ab57e4476c22aa0af2a7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7418a444_0923309c",
+        "filename": "build/ios/ios_sdk.gni",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1116294
+      },
+      "writtenOn": "2025-03-25T14:38:51Z",
+      "side": 1,
+      "message": "I wouldn\u0027t pick the target based on build errors -- we can fix those.  Instead, I\u0027d pick this based on what you want to support. If supporting tvOS 15 is fine, then drop the comment.",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 39
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "8449270b_27a39d33",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "build/ios/ios_sdk.gni",
+              "range": {
+                "startLine": 18,
+                "startChar": 0,
+                "endLine": 23,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "5e6a1cfb6f2c435cc281ab57e4476c22aa0af2a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
