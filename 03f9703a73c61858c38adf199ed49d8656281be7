@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1f6a2c4b_fca2519e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-24T23:06:52Z",
+      "side": 1,
+      "message": "mini_chromium is only base, so you don\u0027t need to say \"base:\"",
+      "revId": "03f9703a73c61858c38adf199ed49d8656281be7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3e9aa9cd_b36868b1",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
@@ -32,6 +49,24 @@
       "side": 1,
       "message": "\u003e Please could someone run the try jobs for me.\n\nNo trybots for mini_chromium.",
       "parentUuid": "3e9aa9cd_b36868b1",
+      "revId": "03f9703a73c61858c38adf199ed49d8656281be7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b358c649_51227581",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-24T23:06:52Z",
+      "side": 1,
+      "message": "\u003e \u003e Please could someone run the try jobs for me.\n\u003e \n\u003e No trybots for mini_chromium.\n\nYou can propose a Crashpad change rolling mini_chromium in it\u0027s DEPS to the hash of this patch set, and test on the Crashpad bots.",
+      "parentUuid": "b5e1ec42_7e09ee50",
       "revId": "03f9703a73c61858c38adf199ed49d8656281be7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
