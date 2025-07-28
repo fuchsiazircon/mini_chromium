@@ -36,6 +36,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9bf4231f_7b250b07",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-28T23:23:25Z",
+      "side": 1,
+      "message": "\u003e Done\n\nThis was submitted without ever actually being resolved.",
+      "parentUuid": "45bdc78e_93587ed4",
+      "revId": "03f9703a73c61858c38adf199ed49d8656281be7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3e9aa9cd_b36868b1",
