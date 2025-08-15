@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c04ab5d7_c4e04332",
+        "filename": "base/strings/string_number_conversions.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-08-15T19:42:25Z",
+      "side": 1,
+      "message": "`git cl format`",
+      "revId": "25f297597b6b2adffc71c4200e4671c2e75c98c9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
