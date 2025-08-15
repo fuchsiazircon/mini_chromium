@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4cb23f3_29378100",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-08-15T18:14:34Z",
+      "side": 1,
+      "message": "#include",
+      "revId": "d7a8af6d40bd58b92d57ce8fbd7cbd43e2569e0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c967b47_4c94e5a7",
+        "filename": "base/strings/pattern.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-08-15T18:14:34Z",
+      "side": 1,
+      "message": "`#include \u003cstring_view\u003e`",
+      "range": {
+        "startLine": 15,
+        "startChar": 18,
+        "endLine": 15,
+        "endChar": 34
+      },
+      "revId": "d7a8af6d40bd58b92d57ce8fbd7cbd43e2569e0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a223c12f_0dbb1d7c",
+        "filename": "base/strings/strcat.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-08-15T18:14:34Z",
+      "side": 1,
+      "message": "Reflow this comment.",
+      "revId": "d7a8af6d40bd58b92d57ce8fbd7cbd43e2569e0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
