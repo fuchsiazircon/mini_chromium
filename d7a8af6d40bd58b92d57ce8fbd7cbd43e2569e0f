@@ -41,6 +41,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "726a5779_8a85db48",
+        "filename": "base/strings/pattern.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1172779
+      },
+      "writtenOn": "2025-08-15T18:18:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c967b47_4c94e5a7",
+      "range": {
+        "startLine": 15,
+        "startChar": 18,
+        "endLine": 15,
+        "endChar": 34
+      },
+      "revId": "d7a8af6d40bd58b92d57ce8fbd7cbd43e2569e0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a223c12f_0dbb1d7c",
@@ -54,6 +78,24 @@
       "writtenOn": "2025-08-15T18:14:34Z",
       "side": 1,
       "message": "Reflow this comment.",
+      "revId": "d7a8af6d40bd58b92d57ce8fbd7cbd43e2569e0f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36738a65_0bcd626e",
+        "filename": "base/strings/strcat.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1172779
+      },
+      "writtenOn": "2025-08-15T18:18:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a223c12f_0dbb1d7c",
       "revId": "d7a8af6d40bd58b92d57ce8fbd7cbd43e2569e0f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
