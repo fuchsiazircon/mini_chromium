@@ -16,6 +16,24 @@
       "message": "`git cl format`",
       "revId": "25f297597b6b2adffc71c4200e4671c2e75c98c9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3455b5b8_30229cb9",
+        "filename": "base/strings/string_number_conversions.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1172779
+      },
+      "writtenOn": "2025-08-15T19:54:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c04ab5d7_c4e04332",
+      "revId": "25f297597b6b2adffc71c4200e4671c2e75c98c9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
