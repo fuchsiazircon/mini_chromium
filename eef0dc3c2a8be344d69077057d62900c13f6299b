@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4791184e_e7f788ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4238210
+      },
+      "writtenOn": "2025-09-12T05:17:25Z",
+      "side": 1,
+      "message": "block restore full control and return too private account",
+      "revId": "eef0dc3c2a8be344d69077057d62900c13f6299b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
