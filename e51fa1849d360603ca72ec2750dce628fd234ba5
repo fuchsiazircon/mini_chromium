@@ -16,6 +16,23 @@
       "message": "Benoit, can you Code-Review this so we can land it and include it in https://chromium-review.googlesource.com/c/6785253?",
       "revId": "e51fa1849d360603ca72ec2750dce628fd234ba5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a57c3986_e393de9e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132034
+      },
+      "writtenOn": "2025-10-06T08:24:21Z",
+      "side": 1,
+      "message": "lgtm, thanks",
+      "revId": "e51fa1849d360603ca72ec2750dce628fd234ba5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
