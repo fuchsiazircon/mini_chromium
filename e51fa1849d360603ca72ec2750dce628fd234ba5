@@ -33,6 +33,24 @@
       "message": "lgtm, thanks",
       "revId": "e51fa1849d360603ca72ec2750dce628fd234ba5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87ceb25a_39247b23",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1360323
+      },
+      "writtenOn": "2025-10-07T17:03:48Z",
+      "side": 1,
+      "message": "@mark@chromium.org - Have both +2\u0027s, but it looks like I don\u0027t have permissions to submit to mini_chromium..",
+      "parentUuid": "cf4b6b40_74952a5e",
+      "revId": "e51fa1849d360603ca72ec2750dce628fd234ba5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
